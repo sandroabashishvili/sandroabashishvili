@@ -1,4 +1,4 @@
-# Aleksandre (Sandro) Abashishvili
+# Sandro Abashishvili
 
 **Softwareentwickler | Python, JavaScript, Daten & Automatisierung**
 
@@ -50,6 +50,6 @@ technische Zusammenarbeit und ausgewählte Projekte.
 
 ## Kontakt
 
-[Portfolio](https://sandro-abashishvili.sandroabashishvili.chatgpt.site/) ·
+[Portfolio](https://sandroabashishvili.github.io/) ·
 [LinkedIn](https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/) ·
 [GitHub](https://github.com/sandroabashishvili)
