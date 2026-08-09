@@ -3,17 +3,17 @@
 **Softwareentwickler | Python, JavaScript, Daten & Automatisierung**
 
 Ich entwickle Webanwendungen, Dashboards, Automatisierungen und datenbasierte
-Systeme mit praktischem Nutzen. Meine Projekte entstehen aus eigener
-Entwicklung, werden nachvollziehbar dokumentiert und zeigen, wie ich technische
-Aufgaben strukturiere und umsetze.
+Systeme mit Python, JavaScript und APIs. Meine Projekte reichen von einer
+Flask-/SQLite-CRM-Anwendung über operative Dashboards und automatisierte
+Datenpipelines bis zu interaktiven Informationsportalen.
 
 Ich lebe in Kassel, habe Energietechnik studiert und bringe praktische Erfahrung
-im Umgang mit Computern, Daten und technischen Systemen mit. Für neue
-Technologien und bestehende Codebasen arbeite ich mich schnell und
-eigenverantwortlich ein.
+im Umgang mit Computern, Daten und technischen Systemen mit. Eigene
+funktionsfähige Projekte, saubere Dokumentation und die schnelle Einarbeitung in
+neue Technologien stehen im Mittelpunkt meiner Arbeit.
 
-Ich bin offen für Junior- und Quereinstiegspositionen, Start-up-Teams,
-technische Zusammenarbeit und ausgewählte Projekte.
+Ich bin offen für Vollzeitstellen, Start-up-Teams, technische Zusammenarbeit
+und ausgewählte Projekte.
 
 ## Technologien und Arbeitsbereiche
 
