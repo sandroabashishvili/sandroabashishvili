@@ -50,6 +50,6 @@ und ausgewählte Projekte.
 
 ## Kontakt
 
-[Portfolio](https://sandroabashishvili.github.io/) ·
+[Portfolio](https://sandro-abashishvili.de/) ·
 [LinkedIn](https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/) ·
 [GitHub](https://github.com/sandroabashishvili)
