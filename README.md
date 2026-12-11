@@ -29,6 +29,13 @@ und ausgewählte Projekte.
   Schwerpunktprojekt: eine öffentliche Plattform für BTC-Signale,
   Marktkontext und nachvollziehbare Systemlogik.
 
+- [**Universal Video Studio**](https://www.youtube.com/@HessenAktuellDE)  
+  100 % lokale KI-Videopipeline (Python, Ollama, GPU-Bildgenerierung, Kokoro-TTS,
+  Remotion) mit vollautomatischem täglichen Upload auf YouTube Shorts,
+  Facebook und Instagram Reels ([YouTube DE](https://www.youtube.com/@HessenAktuellDE) ·
+  [Instagram DE](https://www.instagram.com/hessenaktuellde/) ·
+  [YouTube EN](https://www.youtube.com/@BitcoinLiveSignalsOfficial)).
+
 - [**Education Center CRM**](https://github.com/sandroabashishvili/education-center-crm)  
   Deutschsprachige Flask- und SQLite-Anwendung für Teilnehmer, Kurse,
   Anwesenheit, Rechnungen, Zahlungen und Berichte.
@@ -51,5 +58,5 @@ und ausgewählte Projekte.
 ## Kontakt
 
 [Portfolio](https://sandro-abashishvili.de/) ·
-[LinkedIn](https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/) ·
+[LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/) ·
 [GitHub](https://github.com/sandroabashishvili)
