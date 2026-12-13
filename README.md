@@ -1,62 +1,41 @@
-# Sandro Abashishvili
+# Aleksandre (Sandro) Abashishvili
 
-**Softwareentwickler | Python, JavaScript, Daten & Automatisierung**
+**Software- & Automatisierungsentwickler · Python, Web-Apps, REST-APIs, Dashboards & lokale KI-Pipelines**
 
-Ich entwickle Webanwendungen, Dashboards, Automatisierungen und datenbasierte
-Systeme mit Python, JavaScript und APIs. Meine Projekte reichen von einer
-Flask-/SQLite-CRM-Anwendung über operative Dashboards und automatisierte
-Datenpipelines bis zu interaktiven Informationsportalen.
+Ich entwickle praxisnahe Webanwendungen, automatisierte Datenpipelines, operative Dashboards und lokale KI-Systeme mit Python, Flask, JavaScript, SQLite und modernen Qualitätssicherungs-Workflows.
 
-Ich lebe in Kassel, habe Energietechnik studiert und bringe praktische Erfahrung
-im Umgang mit Computern, Daten und technischen Systemen mit. Eigene
-funktionsfähige Projekte, saubere Dokumentation und die schnelle Einarbeitung in
-neue Technologien stehen im Mittelpunkt meiner Arbeit.
+Ich lebe in Kassel, habe Energietechnik studiert und lege Wert auf klar strukturierte Architektur, nachvollziehbare Datenflüsse, automatisierte Tests (Playwright, Lighthouse, Ruff, Bandit) und saubere Dokumentation.
 
-Ich bin offen für Vollzeitstellen, Start-up-Teams, technische Zusammenarbeit
-und ausgewählte Projekte.
+Offen für Festanstellungen in Deutschland (Kassel, Hybrid oder Remote), technische Zusammenarbeit und ausgewählte Automatisierungs- & Webprojekte.
 
-## Technologien und Arbeitsbereiche
+---
 
-- **Backend und Automatisierung:** Python, Flask, SQLite, Datenverarbeitung
-- **Frontend:** JavaScript, HTML, CSS, responsive Benutzeroberflächen
-- **Daten und Schnittstellen:** REST APIs, JSON, CSV, externe Datenquellen
-- **Werkzeuge:** Git, GitHub, Linux/WSL, Tests und technische Dokumentation
+## Live-Systeme & ausgewählte Projekte
 
-## Ausgewählte Projekte
+| Projekt | Fokus & Stack | Live / Demo |
+|---|---|---|
+| **Universal Video Studio** | 100 % lokale GPU-Videopipeline (Python, Ollama `gemma3:12b`, Realistic Vision, TTS, Remotion 9:16) + automatischer Upload auf YouTube Shorts, Facebook & Instagram Reels | [YouTube DE](https://www.youtube.com/@HessenAktuellDE) · [Instagram DE](https://www.instagram.com/hessenaktuellde/) · [YouTube EN](https://www.youtube.com/@BitcoinLiveSignalsOfficial) |
+| [**Hessen Aktuell**](https://github.com/sandroabashishvili/hessen-aktuell) | Automatisiertes Regionalportal für Nachrichten & Jobs im öffentlichen Dienst mit Python-Quellenadaptern, lokalen KI-Symbolbildern (WebP), Archiven & SEO (`99/100` Lighthouse) | [Live-Portal](https://sandro-abashishvili.de/hessen-aktuell/) |
+| [**Bitcoin Live Signals / SmartSignalHub**](https://github.com/sandroabashishvili/Bitcoin-Live-Signals) | Langfristiges Marktanalyse- & Simulationssystem für BTC-Signale, Risikomanagement, Monitoring und automatisierte Krypto-Briefings | [Live-Plattform](https://sandro-abashishvili.de/Bitcoin-Live-Signals/) |
+| [**Education Center CRM**](https://github.com/sandroabashishvili/education-center-crm) | Deutschsprachige Flask-/SQLite-Anwendung für Kurse, Gruppen, Teilnehmende, Anwesenheit, Zahlungen, Rollen, CSV-Exporte & Backups (`100/100` Lighthouse) | [Live-Demo](https://sandro-abashishvili.de/education-center-crm/) |
+| [**Logistics Operations Dashboard**](https://github.com/sandroabashishvili/logistics-operations-dashboard) | Interaktives Entscheidungsdashboard für Flotte, Routen, Kraftstoffkosten, Auslastung und Rentabilitäts-KPIs | [Live-Demo](https://sandro-abashishvili.de/logistics-operations-dashboard/) |
+| [**Checkpoint Kassel**](https://github.com/sandroabashishvili/checkpoint-kassel) | Schnelle, responsive Unternehmenswebsite für einen KFZ-Meisterbetrieb in Kassel mit sauberem SEO und strukturierten Daten | [Live-Website](https://sandro-abashishvili.de/checkpoint-kassel/) |
+| [**Georgien Atlas**](https://github.com/sandroabashishvili/georgien-atlas) & [**Angeln in Georgien**](https://github.com/sandroabashishvili/angeln-in-georgien) | Interaktive deutschsprachige Länder- & Themenportale mit Leaflet-Karte und strukturierten Daten | [Georgien Atlas](https://sandro-abashishvili.de/georgien-atlas/) · [Angeln](https://sandro-abashishvili.de/angeln-in-georgien/) |
 
-- [**Bitcoin Live Signals / SmartSignalHub**](https://github.com/sandroabashishvili/Bitcoin-Live-Signals)  
-  Mein umfangreichstes langfristiges Entwicklungsprojekt und mein
-  Schwerpunktprojekt: eine öffentliche Plattform für BTC-Signale,
-  Marktkontext und nachvollziehbare Systemlogik.
+---
 
-- [**Universal Video Studio**](https://www.youtube.com/@HessenAktuellDE)  
-  100 % lokale KI-Videopipeline (Python, Ollama, GPU-Bildgenerierung, Kokoro-TTS,
-  Remotion) mit vollautomatischem täglichen Upload auf YouTube Shorts,
-  Facebook und Instagram Reels ([YouTube DE](https://www.youtube.com/@HessenAktuellDE) ·
-  [Instagram DE](https://www.instagram.com/hessenaktuellde/) ·
-  [YouTube EN](https://www.youtube.com/@BitcoinLiveSignalsOfficial)).
+## Technologien & Qualitätssicherung
 
-- [**Education Center CRM**](https://github.com/sandroabashishvili/education-center-crm)  
-  Deutschsprachige Flask- und SQLite-Anwendung für Teilnehmer, Kurse,
-  Anwesenheit, Rechnungen, Zahlungen und Berichte.
+- **Backend & Automatisierung:** Python, Flask, SQLite, Cron/Scheduler, Datenpipelines, REST-APIs (YouTube Data v3, Meta Graph, Google Drive)
+- **Lokale KI & Medien:** Ollama (`gemma3:12b`), Stable Diffusion (local GPU), neuronales TTS, FFmpeg, Remotion
+- **Frontend:** JavaScript (ES6+), semantisches HTML5, modernes CSS (`light-dark()`, Responsive UI)
+- **QA & Betrieb:** Eigenes *Portfolio Quality System* mit Playwright (Chromium/Firefox/WebKit), Lighthouse, Ruff, Bandit, Git/GitHub & Linux/WSL
 
-- [**Logistics Operations Dashboard**](https://github.com/sandroabashishvili/logistics-operations-dashboard)  
-  Interaktives Dashboard für Flotte, Routen, Kosten, Auslastung und operative
-  Kennzahlen auf Basis realistisch strukturierter Beispieldaten.
+---
 
-- [**Hessen Aktuell**](https://github.com/sandroabashishvili/hessen-aktuell)  
-  Regionales Informationsportal mit Python-Pipeline, Quellenadaptern,
-  Nachrichten, Stellenangeboten, Filtern und automatisierter Veröffentlichung.
-
-- [**Georgien Atlas**](https://github.com/sandroabashishvili/georgien-atlas)  
-  Deutschsprachiger Georgien-Atlas mit Regionen, Reiseinformationen und
-  interaktiver Datenkarte.
-
-- [**Angeln in Georgien**](https://github.com/sandroabashishvili/angeln-in-georgien)  
-  Responsive deutschsprachige Website als praxisnahes Webprojekt.
-
-## Kontakt
+## Kontakt & Profile
 
 [Portfolio](https://sandro-abashishvili.de/) ·
 [LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/) ·
+[Upwork](https://www.upwork.com/freelancers/~0111de4b4fd8cb1b48) ·
 [GitHub](https://github.com/sandroabashishvili)
